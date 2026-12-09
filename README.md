@@ -1,13 +1,17 @@
-# Sistem Pembagian & Bobot Kerja Kelompok (C)
+# Group Work Allocation & Weighting System
 
 **Nama Lengkap:** Doni Rayhan Nugraha  
 **Kelas:** 1B — Mekatronika dan Kecerdasan Buatan  
-**Mata Kuliah:** Algoritma dan Pemrograman C  
+**Mata Kuliah:** Algoritma dan Pemrograman — Tugas Akhir Individu 
 
 ---
 
+## Video Presentasi
+Tonton demonstrasi program dan penjelasan kode melalui tautan berikut:
+* **https://drive.google.com/file/d/1p4pYgUFbMjVKrieRgrVfou5L8aNwLWMb/view?usp=sharing**
+
 ## 1. Ringkasan Masalah, Pengguna, Solusi, dan Batasan
-* **Masalah & Calon Pengguna:** Dalam pengerjaan tugas besar perkuliahan, ketua kelompok dan anggota tim mahasiswa sering kesulitan membagi sub-tugas secara adil karena hanya menghitung jumlah item tanpa mempertimbangkan kerumitan teknis, bobot nilai silabus, dan kedekatan *deadline*.
+* **Latar Belakang Permasalahan & Calon Pengguna:** Menginjak dunia perkuliahan kita selalu dihadapkan dengan penugasan yang seringkali dilakukan dalam format kelompok, namun bagaimana caranya menciptakan sistem pembagian tugas yang baik dengan penilaiannya yang objektif berdasarkan kesulitan teknis, bobot nilai silabus, dan *deadline*.
 * **Solusi:** Program berbasis terminal dalam bahasa C yang menghitung skor bobot objektif setiap sub-tugas menggunakan rumus:
   $$\text{Skor Bobot} = (\text{Tingkat Kesulitan} \times 3) + (\text{Bobot Silabus} \times 4) + \text{Skor Deadline}$$
   Program secara otomatis menentukan prioritas tugas (`NORMAL`, `TINGGI`, `KRITIS`), merekap beban poin per anggota (`OVERLOAD`, `SEIMBANG`, `RINGAN`), mengurutkan prioritas tertinggi, serta mencari tugas per penanggung jawab.
@@ -30,7 +34,7 @@
 
 ## 3. Lingkungan Pengujian, Kompilasi, dan Cara Menjalankan
 * **Compiler & Lingkungan Pengujian:** GCC (MinGW64) & OnlineGDB Standard C Compiler (Terminal CLI).
-* **Perintah Kompilasi & Eksekusi:**
+* **Instruksi Kompilasi & Penyelesaian:**
   ```bash
   gcc src/main.c -o program_tugas
   ./program_tugas

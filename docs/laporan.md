@@ -1,9 +1,9 @@
 # Laporan Akhir Proyek: Sistem Pembagian & Bobot Kerja Kelompok
 
 ## 1. Analisis Masalah dan Bukti Empathize
-* **Konteks & Pengguna:** Proyek ini ditujukan bagi mahasiswa yang mengerjakan tugas besar atau proyek kelompok perkuliahan, khususnya ketua tim dan anggota yang perlu membagi pekerjaan secara adil dan memantau prioritas pengerjaan.
-* **Permasalahan:** Pembagian tugas sering dilakukan hanya berdasarkan jumlah item pekerjaan tanpa memperhitungkan kerumitan teknis, bobot nilai di silabus, dan kedekatan tenggat waktu (*deadline*). Akibatnya, beban kerja tim menjadi timpang dan pekerjaan mendesak sering terlambat ditangani.
-* **Bukti Tahap Empathize:** Berdasarkan pengalaman langsung pada tugas kelompok sebelumnya, satu anggota sering mengalami kelebihan beban (*overload*) karena memegang bagian pemrograman inti yang rumit dan mendekati *deadline*, sementara anggota lain memegang bagian administratif dengan jumlah item sama. Tim juga kesulitan menentukan pekerjaan mana yang harus dibantu lebih dulu karena tidak ada indikator prioritas yang terukur.
+* **Konteks & Pengguna:** Proyek ini ditujukan untuk mahasiswa yang sedang menggarap tugas dalam format kelompok dalam dunia perkuliahan, terutama untuk ketua tim yang ditekan untuk membagikan tupoksi kerja yang adil dan memantau prosesnya.
+* **Permasalahan:** Sistem pembagian beban kerja yang eksis di tengah mahasiswa masih terbilang tidak adil karena hanya bergantung pada jumlah item pekerjaan tanpa mempertimbangkan banyak hal, seperti kerumitan teknis pengerjaan, bobot nilai di silabus, dan hari menuju tenggat waktu (*deadline*). Dari situ, beban kerja menjadi tidak setara dan pekerjaan tim menjadi timpang dan pekerjaan mendesak sering terlambat
+* **Bukti Tahap Empathize:** Proyek ini hadir berdasarkan pengalaman serta kerasahan saya yang seringkali mengambil peranan sebagai ketua kelompok, analisa yang saya lihat bahwa terdapat beberapa orang mengalami kelebihan beban (*overload*), contohnya simulasi dalam software Proteus. Kelompok juga seringkali kesulitan mengidentifikasi pekerjaan mana yang memiliki indikator prioritas.
 
 ## 2. Solusi dan Batasan Program
 Program berbasis terminal dalam bahasa C ini menyelesaikan masalah tersebut dengan menghitung skor bobot objektif untuk setiap sub-tugas:
@@ -20,7 +20,7 @@ $$\text{Skor Bobot} = (\text{Tingkat Kesulitan} \times 3) + (\text{Bobot Silabus
 Data sub-tugas direpresentasikan menggunakan `struct Tugas` yang menyimpan kode tugas, nama tugas, nama penanggung jawab, tingkat kesulitan (1–5), bobot silabus (1–5), sisa hari, skor bobot otomatis, dan label prioritas. Seluruh data dikelola dalam *array of struct* berkapasitas hingga 50 data (dengan 5 data contoh bawaan).
 
 Program dibagi menjadi 7 fungsi modular di luar `main()`:
-1. `hitungBobotDanPrioritas()`: Menghitung skor akhir dan label prioritas tugas.
+1. `hitungBobotDanPrioritas()`: Akumulasi skor akhir dan indikator prioritas beban
 2. `inisialisasiDataAwal()`: Memuat 5 data simulasi awal saat program dimulai.
 3. `tambahTugas()`: Menambahkan sub-tugas baru beserta validasi input.
 4. `tampilkanSemuaTugas()`: Menampilkan seluruh tugas dalam format tabel terminal.

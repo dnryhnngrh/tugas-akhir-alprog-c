@@ -1,0 +1,7 @@
+| Kode | Nama Sub-Tugas | Penanggung Jawab | Kesulitan | Bobot Silabus | Sisa Hari | Skor Bobot | Status |
+| :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
+| T01 | Analisis Masalah & Empathize | Andi | 2 | 4 | 7 | 24 | NORMAL |
+| T02 | Perancangan Struct & Flowchart | Budi | 3 | 4 | 5 | 30 | TINGGI |
+| T03 | Implementasi Coding & Sorting | Citra | 5 | 5 | 2 | 45 | KRITIS |
+| T04 | Pengujian 6 Skenario & Laporan | Andi | 3 | 5 | 3 | 34 | TINGGI |
+| T05 | Pembuatan Video Presentasi | Doni | 2 | 3 | 1 | 28 | TINGGI |
